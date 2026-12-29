@@ -18,6 +18,8 @@
 
     <properties>
         <java.version>17</java.version>
+        <sonar.host.url>http://54.79.128.217:9000/</sonar.host.url>
+        <sonar.login>squ_a6f405d8d2229e102afc6f2d9f21b8467fc38faf</sonar.login>
     </properties>
 
     <dependencies>
