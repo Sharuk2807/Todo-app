@@ -36,7 +36,8 @@
             <scope>provided</scope>
         </dependency>
     </dependencies>
-                 <distributionManagement>
+                 
+    <distributionManagement>
 
             <repository>
               <id>nexus</id>
@@ -50,7 +51,7 @@
               <url>http://16.179.91.234:8081/sharuk/repository/Todo-snapshot/</url>
             </snapshotRepository>
 
-        </distributionManagement>
+    </distributionManagement>
 
     <build>
         <finalName>todo-app</finalName>
