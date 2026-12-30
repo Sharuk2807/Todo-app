@@ -41,13 +41,13 @@
             <repository>
               <id>nexus</id>
               <name>sharuk-app-snaphot</name>
-              <url>http://3.27.6.41:8081/sharuk/repository/Todo-release/</url>
+              <url>http://16.179.91.234:8081/sharuk/repository/Todo-release/</url>
             </repository>
 
             <snapshotRepository>
               <id>nexus</id>
               <name>sharuk-app-Release</name>
-              <url>http://3.27.6.41:8081/sharuk/repository/Todo-snapshot/</url>
+              <url>http://16.179.91.234:8081/sharuk/repository/Todo-snapshot/</url>
             </snapshotRepository>
 
         </distributionManagement>
