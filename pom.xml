@@ -36,6 +36,22 @@
             <scope>provided</scope>
         </dependency>
     </dependencies>
+                 
+    <distributionManagement>
+
+            <repository>
+              <id>nexus</id>
+              <name>sharuk-app-snaphot</name>
+              <url>http://16.179.91.234:8081/sharuk/repository/Todo-release/</url>
+            </repository>
+
+            <snapshotRepository>
+              <id>nexus</id>
+              <name>sharuk-app-Release</name>
+              <url>http://16.179.91.234:8081/sharuk/repository/Todo-snapshot/</url>
+            </snapshotRepository>
+
+    </distributionManagement>
 
     <build>
         <finalName>todo-app</finalName>
